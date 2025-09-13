@@ -3,57 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eder Proveedor - Streaming & Internet</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>Eder Proveedor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <header>
-    <h1>Eder Proveedor</h1>
-    <p>Streaming y planes móviles al mejor precio</p>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Encabezado -->
+  <header class="bg-green-600 text-white text-center py-6 shadow-lg">
+    <h1 class="text-3xl font-bold">Eder Proveedor</h1>
+    <p class="text-lg">Streaming y planes móviles</p>
   </header>
 
-  <main>
-    <section class="plans">
+  <!-- Contenido -->
+  <main class="max-w-4xl mx-auto p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
 
-      <div class="card">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Netflix_icon.svg" alt="Netflix">
-        <h2>Netflix</h2>
-        <p class="price">$12.500</p>
-        <a href="https://wa.me/573507594335?text=Hola%20quiero%20comprar%20Netflix" target="_blank" class="btn">Comprar en WhatsApp</a>
-      </div>
+    <!-- Netflix -->
+    <div class="bg-white shadow-lg rounded-2xl p-6 text-center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Netflix_logo.svg" alt="Netflix" class="w-16 h-16 mx-auto mb-2">
+      <h2 class="text-xl font-semibold">Netflix</h2>
+      <p class="text-blue-600 font-bold text-lg">$12.500</p>
+      <a href="https://wa.me/573507594335?text=Hola%20Eder,%20quiero%20comprar%20Netflix" 
+         class="mt-3 inline-block bg-green-500 text-white px-4 py-2 rounded-lg shadow hover:bg-green-600">
+        Comprar en WhatsApp
+      </a>
+    </div>
 
-      <div class="card">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Tigo_logo.png" alt="Tigo">
-        <h2>Planes Tigo</h2>
-        <p class="price">$20.000</p>
-        <a href="https://wa.me/573507594335?text=Hola%20quiero%20comprar%20un%20plan%20Tigo" target="_blank" class="btn">Comprar en WhatsApp</a>
-      </div>
+    <!-- Tigo -->
+    <div class="bg-white shadow-lg rounded-2xl p-6 text-center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Tigo_logo.png" alt="Tigo" class="w-16 h-16 mx-auto mb-2">
+      <h2 class="text-xl font-semibold">Planes Tigo</h2>
+      <p class="text-blue-600 font-bold text-lg">$20.000</p>
+      <a href="https://wa.me/573507594335?text=Hola%20Eder,%20quiero%20comprar%20plan%20Tigo" 
+         class="mt-3 inline-block bg-green-500 text-white px-4 py-2 rounded-lg shadow hover:bg-green-600">
+        Comprar en WhatsApp
+      </a>
+    </div>
 
-      <div class="card">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/WOM_Logo.png" alt="Wom">
-        <h2>Planes Wom</h2>
-        <p class="price">$20.000</p>
-        <a href="https://wa.me/573507594335?text=Hola%20quiero%20comprar%20un%20plan%20Wom" target="_blank" class="btn">Comprar en WhatsApp</a>
-      </div>
+    <!-- Wom -->
+    <div class="bg-white shadow-lg rounded-2xl p-6 text-center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/WOM_logo.png" alt="Wom" class="w-16 h-16 mx-auto mb-2">
+      <h2 class="text-xl font-semibold">Planes Wom</h2>
+      <p class="text-blue-600 font-bold text-lg">$20.000</p>
+      <a href="https://wa.me/573507594335?text=Hola%20Eder,%20quiero%20comprar%20plan%20Wom" 
+         class="mt-3 inline-block bg-green-500 text-white px-4 py-2 rounded-lg shadow hover:bg-green-600">
+        Comprar en WhatsApp
+      </a>
+    </div>
 
-      <div class="card">
-        <img src="https://cdn-icons-png.flaticon.com/512/3144/3144456.png" alt="Internet ilimitado">
-        <h2>Internet Ilimitado</h2>
-        <p class="price">HTTP Custom</p>
-        <a href="https://wa.me/573507594335?text=Hola%20quiero%20Internet%20ilimitado%20HTTP%20Custom" target="_blank" class="btn">Comprar en WhatsApp</a>
-      </div>
+    <!-- Internet ilimitado -->
+    <div class="bg-white shadow-lg rounded-2xl p-6 text-center">
+      <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png" alt="Internet" class="w-16 h-16 mx-auto mb-2">
+      <h2 class="text-xl font-semibold">Internet Ilimitado</h2>
+      <p class="text-blue-600 font-bold text-lg">HTTP Custom</p>
+      <a href="https://wa.me/573507594335?text=Hola%20Eder,%20quiero%20comprar%20Internet%20Ilimitado" 
+         class="mt-3 inline-block bg-green-500 text-white px-4 py-2 rounded-lg shadow hover:bg-green-600">
+        Comprar en WhatsApp
+      </a>
+    </div>
 
-    </section>
-
-    <section class="counter">
-      <p>Visitas:
-        <img src="https://visitor-badge.glitch.me/badge?page_id=eder-proveedor-web" alt="contador de visitas">
-      </p>
-    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2025 Eder Proveedor. Todos los derechos reservados.</p>
+  <!-- Contador de visitas -->
+  <footer class="text-center mt-10 py-6 bg-gray-200">
+    <h3 class="text-lg font-semibold mb-2">Visitas</h3>
+    <img src="https://hitwebcounter.com/counter/counter.php?page=1234567&style=0001&nbdigits=5&type=page&initCount=0" 
+         title="contador de visitas" alt="contador de visitas" border="0" />
   </footer>
+
 </body>
 </html>
